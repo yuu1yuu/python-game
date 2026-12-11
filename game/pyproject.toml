@@ -1,18 +1,21 @@
 [project]
 name = "game"
 version = "0.1.0"
-description = "Add your description here"
+description = "Hoshikuzu Catcher: a Pyxel game with FastAPI and SQLite score ranking"
 readme = "README.md"
 authors = [
     { name = "Yoshiyama", email = "it242289@trident.ac.jp" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "fastapi>=0.115",
     "pyxel>=3.0.5",
+    "uvicorn>=0.34",
 ]
 
 [project.scripts]
 game = "game:main"
+game-server = "game.server:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
